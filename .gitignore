@@ -1,0 +1,4 @@
+.env
+node_modules/
+employee-frontend/node_modules/
+employee-frontend/dist/
